@@ -1,5 +1,3 @@
-# Målanalys
-
 ## 1 Genomförande
 
 ### 1.1 Brainstorm
