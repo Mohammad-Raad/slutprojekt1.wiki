@@ -1,1 +1,1 @@
-Welcome to the slutprojekt1 wiki!
+Welcome to Slutprojekt #1 wiki!
