@@ -1,5 +1,3 @@
-# Personas and scenarios
-
 ## Personas
 
 ### Monica Webb
