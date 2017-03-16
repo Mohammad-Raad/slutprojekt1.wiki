@@ -62,7 +62,7 @@ När Monica kommer till webbutiken hamnar hon på första sidan vid namn "starts
 
 ### Zoe McCartney
 
-När Zoe kommer till webbutiken hamnar hon på första sidan vid namn "startsida". Zoe vill kolla på olika silver armband, hon trycker därför på "smycken" knappen i menyn, kommer till "smycken" sidan och ser flera alternativ på smycken. Hon väljer alternativet "armband" och kommer till en ny sida med diverse armband. Zoe vill endast se silver armband så hon trycker på "sortera" knappen där hon får upp flera alternativ. Hon trycker på "material" alternativet och sedan på "silver" som kommer upp som ett material alternativ.
+När Zoe kommer till webbutiken hamnar hon på första sidan vid namn "startsida". Zoe vill kolla på olika silver armband, hon trycker därför på "smycken" knappen i menyn, kommer till "smycken" sidan och ser flera alternativ på smycken. Hon väljer alternativet "armband" och kommer till en ny sida med diverse armband. Zoe vill endast se silver armband så hon trycker på "filtrera" knappen där hon får upp flera alternativ. Hon trycker på "material" alternativet och sedan på "silver" som kommer upp som ett material alternativ.
 
 ### Gabriel Wagner
 
