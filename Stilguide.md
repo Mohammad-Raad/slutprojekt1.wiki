@@ -1,0 +1,40 @@
+## Text
+
+* Viktig text, det vill säga; titlar, knappar och andra viktiga funktioner ska vara svart med en synlighet av 87%.
+* Vanlig text, det vill säga; Information, beskrivningar och andra fyllnads texter ska vara svart med en synlighet av 55%.
+
+Titlar ska vara 20px i storlek, vanlig text ska ha 11-14px storlek beroende på om det är information om en produkt eller informations snuttar som exempelvis "Copyright" text i footern, som inte ska vara alltför märkvärdiga men endå läsbara.
+
+## Bakgrunder
+
+Sidans bakgrund ska vara färgen rgba(255,191,245,0.20), och aktuella sidan ska ha en vit bakgrund. Alla element på sidan ska sikta på att vara så stilrena som möjligt, vilket innebär att alla färger som tillsätts ska ha en synlighet på 20% givet att färgen bakom elementet har färgen vit. För att begränsa färgfriheten så ska färgtemat på sidan rikta sig endast på rosa, blå och grå, i olika ljusa nyanser.
+
+## Sida
+
+4/7 delar av sidans bredd ska vara centrerad och resten bakgrund, på desktop. På tablet/mobil finns ingen bakgrund och endast en sida som kommer att ta upp 100% av sidans bredd. Sidan beror inte på innehåll utan kommer att ha en bestämd höjd baserad på sidans höjd, vilket är 5/4 delar ungefär (Du måste scrolla ner). Om sidan har mer innehåll än vad 5/4 tillåter kommer den att sträckas ut så höjden blir större på sidan (som standard är sidan alltså 5/4 av vad man kan se).
+
+## Meny
+
+![Meny](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/stilguide/2017-03-19_19-43-52.png?raw=true)
+
+Hur menyn ska se ut, följer färgerna givna från Meny punkten i guiden. Menyns höjd ska vara 70px och bredd ska bero på sidans bredd (ca 4/7 delar av sidans bredd ska vara centrerad och resten bakgrund, på desktop. På tablet/mobil finns ingen bakgrund och endast en sida som kommer att ta upp 100% av sidans bredd).
+
+Ska ha en diffande färg jämfört med sidans vita färg och sidans bakgrund, det vill säga att menyn ska ha en ljusblå färg; rgba(215,225,255,0.2). Menyn ska inte ha en "Knapp" färgade element (se Knappar), texten ska endast ha manyens färg som bakgrund och utan en outline som är grå. När man väljer ett alternativ på menyn så ska denne få en vit bakgrund färg.
+
+## Knappar
+
+Knappar används för exempelvis för att trycka på ett alternativ, gå vidare till annan sida, bläddra vidare bland produkter, filtrera/sortera produkter, med mera. Knapparna är indelade i viktiga-/vanliga-knappar, viktiga knappar är knappar man vill ha uppmärksamhet till, exempelvis så är en "_Köp_" knapp en viktig knapp, samt "_Välj antal_". Viktiga knappar är även nyckel knappar exempelvis på menyn, exempelvis "_Trendigt_" och så vidare. Vanliga knappar fyller en mindre funktion, exempel på dessa kan vara en "_Nästa_" knapp, eller "_Visa info_" knapp, de gör inte så mycket nytta utan ger dig bara mer information om något.
+
+Viktiga knappar är alltså nyckel element som man vill leda användaren till, vanliga knappar utgör en sido funktion som inte är så väsentliga (även om dem utgör en nödvändig funktion). Storlekarna är ungefär 30px höjd, bredden beror helt på textens längd, som ska vara max 13 karaktärer (två ord ska ha flex column för att stacka över varran).
+
+![Viktig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/stilguide/knapp1_viktig.png?raw=true)_Viktig knapp_
+
+![Vanlig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/stilguide/knapp1_vanlig.png?raw=true)_Vanlig knapp_
+
+## Bilder
+
+Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, med ett mellanrum av 12px mellan varje bild (produkt). På en produkt sida ska produktens bild vara 300x300px. Miniatyrbilder (Exempelvis på "Trendigt") ska vara 100x100px.
+
+## Marginaler
+
+Mellan varje element bör det vara 6px (på sidorna, och 3px på botten/toppen) om inte stilguiden säger annat angående ett specifikt element. Menyn är ett undantag då mellanrummet mellan varje knapp ska delas upp beroende på hur stor sidan är, dock ska detta mellanrum vara jämt uppdelat mellan varje element.
