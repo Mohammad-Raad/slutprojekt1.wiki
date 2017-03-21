@@ -13,7 +13,7 @@ Sidans bakgrund ska vara färgen rgba(255,191,245,0.20), och aktuella sidan ska 
 
 4/7 delar av sidans bredd ska vara centrerad och resten bakgrund, på desktop. På tablet/mobil finns ingen bakgrund och endast en sida som kommer att ta upp 100% av sidans bredd. Sidan beror inte på innehåll utan kommer att ha en bestämd höjd baserad på sidans höjd, vilket är 5/4 delar ungefär (Du måste scrolla ner). Om sidan har mer innehåll än vad 5/4 tillåter kommer den att sträckas ut så höjden blir större på sidan (som standard är sidan alltså 5/4 av vad man kan se).
 
-Sidan ska ha en clean finish vilket menas att det inte ska vara några outlines som avgränsar bakgrunden med självaste sidan.
+Sidan ska ha en clean finish vilket menas att det inte ska vara några outlines som avgränsar bakgrunden med självaste sidan. Kanterna på sidan ska ha mjuka hörn som tillför mer lenhet och renhet på sidan.
 
 ## Meny
 
