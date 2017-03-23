@@ -17,11 +17,11 @@ Sidan ska ha en clean finish vilket menas att det inte ska vara några outlines 
 
 ## Meny
 
-![Meny](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/stilguide/2017-03-19_19-43-52.png?raw=true)
+![Meny](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-22_21-05-41.png?raw=true)
 
 Hur menyn ska se ut, följer färgerna givna från Meny punkten i guiden. Menyns höjd ska vara 70px och bredd ska bero på sidans bredd (ca 4/7 delar av sidans bredd ska vara centrerad och resten bakgrund, på desktop. På tablet/mobil finns ingen bakgrund och endast en sida som kommer att ta upp 100% av sidans bredd).
 
-Ska ha en diffande färg jämfört med sidans vita färg och sidans bakgrund, det vill säga att menyn ska ha en ljusblå färg; rgba(215,225,255,0.2). Menyn ska inte ha en "Knapp" färgade element (se Knappar), texten ska endast ha manyens färg som bakgrund och utan en outline som är grå. När man väljer ett alternativ på menyn så ska denne få en vit bakgrund färg.
+Menyn ska diffa från sidans bakgrundsbild men även vara stilren, detta innebär att den ska smälta in med sidan men endå ha en slags ljusblå avgränsare. Menyn ska inte ha en "Knapp" färgade element (se Knappar), texten ska endast ha manyens färg som bakgrund och utan en outline som är grå. När man väljer ett alternativ på menyn så ska denne få en vit bakgrund färg.
 
 ## Knappar
 
@@ -29,9 +29,9 @@ Knappar används för exempelvis för att trycka på ett alternativ, gå vidare 
 
 Viktiga knappar är alltså nyckel element som man vill leda användaren till, vanliga knappar utgör en sido funktion som inte är så väsentliga (även om dem utgör en nödvändig funktion). Storlekarna är ungefär 30px höjd, bredden beror helt på textens längd, som ska vara max 13 karaktärer (två ord ska ha flex column för att stacka över varran).
 
-![Viktig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/stilguide/knapp1_viktig.png?raw=true)_Viktig knapp_
+![Viktig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-22_21-05-411.png?raw=true)
 
-![Vanlig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/stilguide/knapp1_vanlig.png?raw=true)_Vanlig knapp_
+![Vanlig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-23_12-54-32vanlig.png?raw=true)
 
 ## Bilder
 
