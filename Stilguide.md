@@ -48,3 +48,8 @@ Länkars stil varierar beroende på vad det är för något. Länkar ska vara i 
 ## Formulär
 
 Formulär ska ha text i sig som säger vad som är vad (namn, adress, osv), texten ska ha 50% synlighet med vit bakgrund. Formulär boxarna ska ta så mycket plats i längd som dem behöver, det vill säga beroende på hur ett standard namn och efternamn har, så ska bredden på boxen anpassa sig. Höjden på boxen ska var 25px som standard.
+
+## Ikoner
+
+Alla ikoner införskaffas från Googles egen gjorde ikoner på https://material.io/icons/ och väljs ut beroende på syfte.
+Färg på ikonerna som ska användas är svart.
