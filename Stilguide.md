@@ -39,7 +39,7 @@ Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, m
 
 ## Marginaler
 
-Mellan varje element bör det vara 2.5% längd enheter av sidans storlek på sidorna (3% på botten/toppen) om inte stilguiden säger annat angående ett specifikt element. Menyn är ett undantag då mellanrummet mellan varje knapp ska delas upp beroende på hur stor sidan är, dock ska detta mellanrum vara jämt uppdelat mellan varje element. Varje element ska vara indenterade 5% om de är längst sidans kant.
+Mellan varje element bör det vara 2.5% längd enheter av sidans storlek på sidorna (3% på botten/toppen) om inte stilguiden säger annat angående ett specifikt element. Varje element ska vara indenterade 5% om de är längst sidans kant. Menyn är ett undantag då mellanrummet mellan varje knapp ska delas upp beroende på hur stor sidan är, dock ska detta mellanrum vara jämt uppdelat mellan varje element. 
 
 ## Länkar
 
