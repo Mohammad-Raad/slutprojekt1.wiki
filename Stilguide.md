@@ -39,7 +39,7 @@ Viktiga knappar är alltså nyckel element som man vill leda användaren till, v
 
 Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, med ett mellanrum av 12px mellan varje bild (produkt). På en produkt sida ska produktens bild vara 300x300px. Miniatyrbilder (Exempelvis på "Trendigt") ska vara 100x100px.
 
-Bild titlar ska ha blå bakgrund med låg synlighet (aliceblue).
+Bild titlar ska ha blå bakgrund med låg synlighet (aliceblue). Bilder (inklusive dess titel) ska ha en ram med färg aliceblue på 2px tjock.
 
 ## Marginaler
 
