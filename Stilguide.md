@@ -39,6 +39,8 @@ Viktiga knappar är alltså nyckel element som man vill leda användaren till, v
 
 Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, med ett mellanrum av 12px mellan varje bild (produkt). På en produkt sida ska produktens bild vara 300x300px. Miniatyrbilder (Exempelvis på "Trendigt") ska vara 100x100px.
 
+Bild titlar ska ha blå bakgrund med låg synlighet.
+
 ## Marginaler
 
 Mellan varje element bör det vara 2.5% längd enheter av sidans storlek på sidorna (3% på botten/toppen) om inte stilguiden säger annat angående ett specifikt element. Varje element ska vara indenterade 5% om de är längst sidans kant. Menyn är ett undantag då mellanrummet mellan varje knapp ska delas upp beroende på hur stor sidan är, dock ska detta mellanrum vara jämt uppdelat mellan varje element. 
