@@ -3,7 +3,7 @@
 * Viktig text, det vill säga; titlar, knappar och andra viktiga funktioner ska vara svart med en synlighet av 87%.
 * Vanlig text, det vill säga; Information, beskrivningar och andra fyllnads texter ska vara svart med en synlighet av 55%.
 
-Titlar ska vara 30px i storlek, vanlig text ska ha 11-14px storlek beroende på om det är information om en produkt eller informations snuttar som exempelvis "Copyright" text i footern, som inte ska vara alltför märkvärdiga men endå läsbara.
+Titlar ska vara 30px i storlek, vanlig text ska ha 11-14px storlek beroende på om det är information om en produkt eller informations snuttar som exempelvis "Copyright" text i footern, som inte ska vara alltför märkvärdiga men endå läsbara. Kostnader ska vara skrivna i med kursiv stil då den ska stå ut; på sidor som visar flera produkter är kostnad texten vanlig, på en produkt sida är kostnad texten i bold.
 
 ## Bakgrunder
 
