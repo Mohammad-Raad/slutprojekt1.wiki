@@ -3,7 +3,7 @@
 * Viktig text, det vill säga; titlar, knappar och andra viktiga funktioner ska vara svart med en synlighet av 87%.
 * Vanlig text, det vill säga; Information, beskrivningar och andra fyllnads texter ska vara svart med en synlighet av 55%.
 
-Titlar ska vara 20px i storlek, vanlig text ska ha 11-14px storlek beroende på om det är information om en produkt eller informations snuttar som exempelvis "Copyright" text i footern, som inte ska vara alltför märkvärdiga men endå läsbara.
+Titlar ska vara 30px i storlek, vanlig text ska ha 11-14px storlek beroende på om det är information om en produkt eller informations snuttar som exempelvis "Copyright" text i footern, som inte ska vara alltför märkvärdiga men endå läsbara.
 
 ## Bakgrunder
 
@@ -39,7 +39,7 @@ Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, m
 
 ## Marginaler
 
-Mellan varje element bör det vara 6px (på sidorna, och 3px på botten/toppen) om inte stilguiden säger annat angående ett specifikt element. Menyn är ett undantag då mellanrummet mellan varje knapp ska delas upp beroende på hur stor sidan är, dock ska detta mellanrum vara jämt uppdelat mellan varje element.
+Mellan varje element bör det vara 2.5% längd enheter av sidans storlek på sidorna (3% på botten/toppen) om inte stilguiden säger annat angående ett specifikt element. Menyn är ett undantag då mellanrummet mellan varje knapp ska delas upp beroende på hur stor sidan är, dock ska detta mellanrum vara jämt uppdelat mellan varje element. Varje element ska vara indenterade 5% om de är längst sidans kant.
 
 ## Länkar
 
