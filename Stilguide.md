@@ -9,7 +9,7 @@ Titlar i bilder som är utvalda, i exempelvis trendigt, ska ha storlek 20 på si
 
 ## Bakgrunder
 
-Sidans bakgrund ska vara färgen rgba(255,191,245,0.50) (#ffbff5), och aktuella sidan ska ha en vit bakgrund. Alla element på sidan ska sikta på att vara så stilrena som möjligt, vilket innebär att alla färger som tillsätts ska ha en synlighet på 20% givet att färgen bakom elementet har färgen vit. För att begränsa färgfriheten så ska färgtemat på sidan rikta sig endast på rosa, blå och grå, i olika ljusa nyanser.
+Sidans bakgrund ska vara färgen rgba(255,191,245,0.50) (#ffbff5), och aktuella sidan ska ha en vit bakgrund. Alla element på sidan ska sikta på att vara så stilrena som möjligt, vilket innebär att alla färger som tillsätts ska ha en synlighet på 20% givet att färgen bakom elementet har färgen vit. För att begränsa färgfriheten så ska färgtemat på sidan rikta sig endast på rosa och grå, i olika ljusa nyanser.
 
 ## Sida
 
@@ -23,7 +23,7 @@ Sidan ska ha en clean finish vilket menas att det inte ska vara några outlines 
 
 Hur menyn ska se ut, följer färgerna givna från Meny punkten i guiden. Menyns höjd ska vara 70px och bredd ska bero på sidans bredd (ca 4/7 delar av sidans bredd ska vara centrerad och resten bakgrund, på desktop. På tablet/mobil finns ingen bakgrund och endast en sida som kommer att ta upp 100% av sidans bredd).
 
-Menyn ska diffa från sidans bakgrundsbild men även vara stilren, detta innebär att den ska smälta in med sidan men endå ha en slags ljusblå avgränsare. Menyn ska inte ha en "Knapp" färgade element (se Knappar), texten ska endast ha manyens färg som bakgrund och utan en outline som är grå. När man väljer ett alternativ på menyn så ska denne få en vit bakgrund färg.
+Menyn ska diffa från sidans bakgrundsbild men även vara stilren, detta innebär att den ska smälta in med sidan men endå ha en slags grå (lightgrey) avgränsare. Menyn ska inte ha en "Knapp" färgade element (se Knappar), texten ska endast ha manyens färg som bakgrund och utan en outline som är grå. När man väljer ett alternativ på menyn så ska denne få en vit bakgrund färg.
 
 ## Knappar
 
@@ -39,7 +39,7 @@ Viktiga knappar är alltså nyckel element som man vill leda användaren till, v
 
 Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, med ett mellanrum av 12px mellan varje bild (produkt). På en produkt sida ska produktens bild vara 300x300px. Miniatyrbilder (Exempelvis på "Trendigt") ska vara 100x100px.
 
-Bild titlar ska ha blå bakgrund med låg synlighet (aliceblue). Bilder (inklusive dess titel) ska ha en ram med färg aliceblue på 2px tjock.
+Bild titlar ska ha grå bakgrund med låg synlighet (lightgrey). Bilder (inklusive dess titel) ska ha en ram med färg lightgrey på 2px tjock.
 
 ## Marginaler
 
