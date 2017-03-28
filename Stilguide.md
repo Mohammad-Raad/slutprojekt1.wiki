@@ -27,9 +27,9 @@ Menyn ska diffa från sidans bakgrundsbild men även vara stilren, detta innebä
 
 ## Knappar
 
-Knappar används för exempelvis för att trycka på ett alternativ, gå vidare till annan sida, bläddra vidare bland produkter, filtrera/sortera produkter, med mera. Knapparna är indelade i viktiga-/vanliga-knappar, viktiga knappar är knappar man vill ha uppmärksamhet till, exempelvis så är en "_Köp_" knapp en viktig knapp, samt "_Välj antal_". Viktiga knappar är även nyckel knappar exempelvis på menyn, exempelvis "_Trendigt_" och så vidare. Vanliga knappar fyller en mindre funktion, exempel på dessa kan vara en "_Nästa_" knapp, eller "_Visa info_" knapp, de gör inte så mycket nytta utan ger dig bara mer information om något.
+Knappar används för exempelvis för att trycka på ett alternativ, gå vidare till annan sida, bläddra vidare bland produkter, filtrera/sortera produkter, med mera. Knapparna är indelade i viktiga-/vanliga-knappar, viktiga knappar är knappar man vill ha uppmärksamhet till, exempelvis så är en "_Köp_" knapp en viktig knapp, samt "_Välj antal_". Viktiga knappar är även nyckel knappar exempelvis på menyn, exempelvis "_Trendigt_" och så vidare. Vanliga knappar fyller en mindre funktion, exempel på dessa kan vara en "_Nästa_" knapp, eller "_Visa info_" knapp, de gör inte så mycket nytta utan ger dig bara mer information om något. 
 
-Viktiga knappar är alltså nyckel element som man vill leda användaren till, vanliga knappar utgör en sido funktion som inte är så väsentliga (även om dem utgör en nödvändig funktion). Storlekarna är ungefär 30px höjd, bredden beror helt på textens längd, som ska vara max 13 karaktärer (två ord ska ha flex column för att stacka över varran).
+Viktiga knappar är alltså nyckel element som man vill leda användaren till, vanliga knappar utgör en sido funktion som inte är så väsentliga (även om dem utgör en nödvändig funktion). Storlekarna är ungefär 30px höjd, bredden beror helt på textens längd, som ska vara max 13 karaktärer (två ord ska ha flex column för att stacka över varran). Dem ska även ha en lite off-vit färg för att skilja dem från sidans vita bakgrund, detta handlar om kontrasten i princip.
 
 ![Viktig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-22_21-05-411.png?raw=true)
 
