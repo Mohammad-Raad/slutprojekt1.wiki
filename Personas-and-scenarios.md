@@ -67,3 +67,7 @@ När Zoe kommer till webbutiken hamnar hon på första sidan vid namn "startsida
 ### Gabriel Wagner
 
 När Gabriel kommer till webbutiken hamnar han på första sidan vid namn "startsida". Gabriel är förtjust i webbutiken och vill gärna forma ett samarbete med dem. Han trycker därför på "kontakta oss" knappen i menyn. Där ser han information om företaget Nitoras och ser under rubriken "kom i kontakt med oss" att det finns mail adresser angående samarbeten eller sponsring. Han trycker på en email adress och förs sedan vidare till Outlook.
+
+***
+
+Senarios som används på sidan är Gabriel Wagners samt Zoe McCartneys.
