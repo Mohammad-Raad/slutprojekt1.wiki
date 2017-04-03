@@ -5,7 +5,7 @@
 
 Titlar ska vara 30px i storlek, vanlig text ska ha 12-15px storlek beroende på om det är information om en produkt eller informations snuttar som exempelvis "Copyright" text i footern, som inte ska vara alltför märkvärdiga men endå läsbara. Kostnader ska vara skrivna i med kursiv stil då den ska stå ut; på sidor som visar flera produkter är kostnad texten vanlig, på en produkt sida är kostnad texten i bold.
 
-Titlar i bilder som är utvalda, i exempelvis trendigt, ska ha storlek 20 på sin titel text. Bilder som är små fast utvalda ska ha standard 15 storlek på sin text.
+Titlar i bilder som är utvalda, i exempelvis trendigt, ska ha storlek 20 på sin titel text. Bilder som är små fast utvalda ska ha standard 15 storlek på sin text. Texten ovanför formulär ska vara vanlig text med en storlek på cirka 13px.
 
 ## Bakgrunder
 
@@ -35,11 +35,15 @@ Viktiga knappar är alltså nyckel element som man vill leda användaren till, v
 
 ![Vanlig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-23_12-54-32vanlig.png?raw=true)
 
+Knappar som överskrider 13 karaktärer ska ha två rader.
+
+Knappar som är klickbara och har en bild i sig ska dem ha höjden beroende på bilden som ska vara 200px hög, detta är nyckeldel då man ska kunna se den klickbara knappen. Knappar för bläddring används för att gå igenom bilder och ska skuggas in till en mörkare färg när muspekaren är över, detta är för en mer clean effekt, när muspekaren inte är överknappen längre ska den återgå till sin ursprungliga färg.
+
 ## Bilder
 
-Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, med ett mellanrum av 12px mellan varje bild (produkt). På en produkt sida ska produktens bild vara 300x300px. Miniatyrbilder (Exempelvis på "Trendigt") ska vara 100x100px.
+Bilder på en sida (visar flertal olika produkter) ska ha storleken 200x200px, med ett mellanrum av 12px mellan varje bild (produkt). På en produkt sida ska produktens bild vara 400x400px. Miniatyrbilder (Exempelvis på "Trendigt") ska vara 200x200px.
 
-Bild titlar ska ha grå bakgrund med låg synlighet (lightgrey). Bilder (inklusive dess titel) ska ha en ram med färg lightgrey på 2px tjock.
+Bild titlar ska ha grå bakgrund med låg synlighet (lightgrey). Bilder (inklusive dess titel) ska ha en ram med färg lightgrey på 2px tjock. Bild spel som ska kunna bläddras ska ha en effekt då när man bläddrar från bild till bild så ska bilden gå från osynlig till synlig som återigen ger en renare finish och som återkopplas till sidans andra element.
 
 ## Marginaler
 
@@ -51,9 +55,9 @@ Länkars stil varierar beroende på vad det är för något. Länkar ska vara i 
 
 ## Formulär
 
-Formulär ska ha text i sig som säger vad som är vad (namn, adress, osv), texten ska ha 50% synlighet med vit bakgrund. Formulär boxarna ska ta så mycket plats i längd som dem behöver, det vill säga beroende på hur ett standard namn och efternamn har, så ska bredden på boxen anpassa sig. Höjden på boxen ska var 25px som standard.
+Formulär ska ha text i sig som säger vad som är vad (namn, adress, osv), texten ska ha 50% synlighet med vit bakgrund. Formulär boxarna ska ta så mycket plats i längd som dem behöver, det vill säga beroende på hur ett standard namn och efternamn har, så ska bredden på boxen anpassa sig. Höjden på boxen ska var 25px som standard. Formulär kräver även en inre skugga för att se djupare och modernare ut. Mer specifikt ska skuggan ha en specifikation på 1px 1px 10px -6px rgba(0,0,0,0.75) och vara 20px hög vid normala formulär.
 
 ## Ikoner
 
 Alla ikoner införskaffas från Googles egen gjorde ikoner på https://material.io/icons/ och väljs ut beroende på syfte.
-Färg på ikonerna som ska användas är svart.
+Färg på ikonerna som ska användas är svart. Eller från ikoner inbyggda i självaste html.
