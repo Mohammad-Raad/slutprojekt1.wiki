@@ -61,3 +61,7 @@ Formulär ska ha text i sig som säger vad som är vad (namn, adress, osv), text
 
 Alla ikoner införskaffas från Googles egen gjorde ikoner på https://material.io/icons/ och väljs ut beroende på syfte.
 Färg på ikonerna som ska användas är svart. Eller från ikoner inbyggda i självaste html.
+
+## Mobil
+
+Information och text på mobil bör istället för att vara flex row (dvs placerade ir ad i sidan) så ska dem helst vara flex column (under varran), iallafall när det gäller bilder med förklarande text, då mobiler inte alltid har lika stor bredd som desktop har.
