@@ -34,6 +34,7 @@ Viktiga knappar är alltså nyckel element som man vill leda användaren till, v
 ![Viktig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/oviktig.png?raw=true)
 
 ![Vanlig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/viktig.png?raw=true)
+
 Knappar som överskrider 13 karaktärer ska ha två rader.
 
 Knappar som är klickbara och har en bild i sig ska dem ha höjden beroende på bilden som ska vara 200px hög, detta är nyckeldel då man ska kunna se den klickbara knappen. Knappar för bläddring används för att gå igenom bilder och ska skuggas in till en mörkare färg när muspekaren är över, detta är för en mer clean effekt, när muspekaren inte är överknappen längre ska den återgå till sin ursprungliga färg.
