@@ -31,9 +31,9 @@ Knappar används för exempelvis för att trycka på ett alternativ, gå vidare 
 
 Viktiga knappar är alltså nyckel element som man vill leda användaren till, vanliga knappar utgör en sido funktion som inte är så väsentliga (även om dem utgör en nödvändig funktion). Storlekarna är ungefär 30px höjd, bredden beror helt på textens längd, som ska vara max 13 karaktärer (två ord ska ha flex column för att stacka över varran). Dem ska även ha en lite off-vit färg för att skilja dem från sidans vita bakgrund, detta handlar om kontrasten i princip.
 
-![Viktig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/oviktig.png?raw=true)
+![Viktig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/oviktig.png?raw=true) _Viktig knapp_
 
-![Vanlig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/viktig.png?raw=true)
+![Vanlig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/viktig.png?raw=true) _Vanlig knapp_
 
 Knappar som överskrider 13 karaktärer ska ha två rader.
 
