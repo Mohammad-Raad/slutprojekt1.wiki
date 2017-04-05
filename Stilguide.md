@@ -9,7 +9,7 @@ Titlar i bilder som är utvalda, i exempelvis trendigt, ska ha storlek 20 på si
 
 ## Bakgrunder
 
-Sidans bakgrund ska vara färgen rgba(255,191,245,0.50) (#ffbff5), och aktuella sidan ska ha en vit bakgrund. Alla element på sidan ska sikta på att vara så stilrena som möjligt, vilket innebär att alla färger som tillsätts ska ha en synlighet på 20% givet att färgen bakom elementet har färgen vit. För att begränsa färgfriheten så ska färgtemat på sidan rikta sig endast på rosa och grå, i olika ljusa nyanser.
+Sidans bakgrund ska vara färgen lavender, en blå liknande färg, och aktuella sidan ska ha en vit bakgrund. Alla element på sidan ska sikta på att vara så stilrena som möjligt, vilket innebär att alla färger som tillsätts ska ha en synlighet på 20% givet att färgen bakom elementet har färgen vit. För att begränsa färgfriheten så ska färgtemat på sidan rikta sig endast på valender och grå, i olika ljusa nyanser.
 
 ## Sida
 
