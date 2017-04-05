@@ -2,7 +2,7 @@
 
 ### Monica Webb
 
-![Monica Webb](https://dl.dropboxusercontent.com/u/99892820/female-users/women27-photo-by-Mikhail-Koninin.jpg)
+![Monica Webb](https://previews.123rf.com/images/igabriela/igabriela1206/igabriela120600024/14225830-Portrait-of-a-beautiful-20-year-old-woman-enjoying-a-summer-day-outdoor--Stock-Photo.jpg)
 
 * Kön: Kvinna
 * Ålder: 24
@@ -20,7 +20,7 @@ Monica vill bli en väldigt känd bloggerska och flytta till USA där hon sedan 
 
 ### Gabriel Wagner
 
-![Gabriel Wagner](https://dl.dropboxusercontent.com/u/99892820/male-users/men26-photo-by-Felix-Huth.jpg)
+![Gabriel Wagner](http://c8.alamy.com/comp/BXF8DM/head-shoulders-portrait-20-30-year-old-young-male-caucasian-man-uk-BXF8DM.jpg)
 
 * Kön: Man
 * Ålder: 32
@@ -38,7 +38,7 @@ Gabriel letar efter andra företag han möjligtvis kan köpa in varor ifrån, i 
 
 ### Zoe McCartney
 
-![Zoe McCartney](https://dl.dropboxusercontent.com/u/99892820/female-users/women5-photo-by-Allan-Holmes.jpg)
+![Zoe McCartney](http://cf.ltkcdn.net/pregnancy/images/std/84666-382x253-40YearOldWoman.jpg)
 
 * Kön: Kvinna
 * Ålder: 47
