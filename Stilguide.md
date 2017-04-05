@@ -19,7 +19,7 @@ Sidan ska ha en clean finish vilket menas att det inte ska vara några outlines 
 
 ## Meny
 
-![Meny](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-22_21-05-41.png?raw=true)
+![Meny](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/meny.png?raw=true)
 
 Hur menyn ska se ut, följer färgerna givna från Meny punkten i guiden. Menyns höjd ska vara 70px och bredd ska bero på sidans bredd (ca 4/7 delar av sidans bredd ska vara centrerad och resten bakgrund, på desktop. På tablet/mobil finns ingen bakgrund och endast en sida som kommer att ta upp 100% av sidans bredd).
 
@@ -31,10 +31,9 @@ Knappar används för exempelvis för att trycka på ett alternativ, gå vidare 
 
 Viktiga knappar är alltså nyckel element som man vill leda användaren till, vanliga knappar utgör en sido funktion som inte är så väsentliga (även om dem utgör en nödvändig funktion). Storlekarna är ungefär 30px höjd, bredden beror helt på textens längd, som ska vara max 13 karaktärer (två ord ska ha flex column för att stacka över varran). Dem ska även ha en lite off-vit färg för att skilja dem från sidans vita bakgrund, detta handlar om kontrasten i princip.
 
-![Viktig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-22_21-05-411.png?raw=true)
+![Viktig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/oviktig.png?raw=true)
 
-![Vanlig knapp](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/2017-03-23_12-54-32vanlig.png?raw=true)
-
+![Vanlig](https://github.com/Mohammad-Raad/slutprojekt1/blob/master/viktig.png?raw=true)
 Knappar som överskrider 13 karaktärer ska ha två rader.
 
 Knappar som är klickbara och har en bild i sig ska dem ha höjden beroende på bilden som ska vara 200px hög, detta är nyckeldel då man ska kunna se den klickbara knappen. Knappar för bläddring används för att gå igenom bilder och ska skuggas in till en mörkare färg när muspekaren är över, detta är för en mer clean effekt, när muspekaren inte är överknappen längre ska den återgå till sin ursprungliga färg.
